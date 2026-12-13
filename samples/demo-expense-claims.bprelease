@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bpr:release xmlns:bpr="http://www.blueprism.co.uk/product/release">
+  <bpr:name>Demo - Expense Claims v1.0</bpr:name>
+  <bpr:release-notes>Made-up demo release for trying Release Lens</bpr:release-notes>
+  <bpr:created>2026-11-02 09:00:00Z</bpr:created>
+  <bpr:package-name>Demo - Expense Claims</bpr:package-name>
+  <bpr:user-created-by>demo</bpr:user-created-by>
+  <bpr:contents>
+    <process id="{Expense Claims - Dispatcher}" name="Expense Claims - Dispatcher"><xml>&lt;process name="Expense Claims - Dispatcher" version="1.0" bpversion="7.1.2" narrative="Loads claims and starts the worker" xmlns="http://www.blueprism.co.uk/product/process"&gt;
+  &lt;subsheet subsheetid="m"&gt;&lt;name&gt;Main&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;stage stageid="d1" name="Start" type="Start"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;onsuccess&gt;d2&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="d2" name="Claims Folder" type="Data"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;datatype&gt;text&lt;/datatype&gt;&lt;exposure&gt;Environment&lt;/exposure&gt;&lt;/stage&gt;
+  &lt;stage stageid="d3" name="Read Claims File" type="Action"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;resource object="Utility - File Management" action="Get Files"/&gt;&lt;inputs&gt;&lt;input name="Folder" type="text" expr="[Claims Folder]"/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;d4&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="d4" name="Launch Portal" type="Action"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;resource object="Web - Expense Portal" action="Launch"/&gt;&lt;inputs&gt;&lt;input name="URL" type="text" expr="[Portal URL]"/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;d5&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="d5" name="Portal URL" type="Data"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;datatype&gt;text&lt;/datatype&gt;&lt;exposure&gt;Environment&lt;/exposure&gt;&lt;/stage&gt;
+  &lt;stage stageid="d6" name="Add Claims" type="Action"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Add To Queue"/&gt;&lt;inputs&gt;&lt;input name="Queue Name" type="text" expr='"Expense Claims"'/&gt;&lt;input name="Data" type="text" expr="[Claims]"/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;d7&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="d7" name="Run Worker" type="Process"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;process name="Expense Claims - Worker"/&gt;&lt;onsuccess&gt;d8&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="d8" name="Send Summary" type="Action"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;resource object="Email - SMTP" action="Send Message"/&gt;&lt;onsuccess&gt;d9&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="d9" name="End" type="End"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;/stage&gt;
+  &lt;stage stageid="dx" name="Folder Missing" type="Exception"&gt;&lt;subsheetid&gt;m&lt;/subsheetid&gt;&lt;exception type="System Exception" detail="Claims folder could not be found"/&gt;&lt;/stage&gt;
+&lt;/process&gt;</xml></process>
+    <process id="{Expense Claims - Worker}" name="Expense Claims - Worker"><xml>&lt;process name="Expense Claims - Worker" version="1.0" bpversion="7.1.2" narrative="Status-driven worker" xmlns="http://www.blueprism.co.uk/product/process"&gt;
+  &lt;subsheet subsheetid="w0"&gt;&lt;name&gt;Main&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;subsheet subsheetid="w1"&gt;&lt;name&gt;1.0 Validate Claim&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;subsheet subsheetid="w2"&gt;&lt;name&gt;2.0 Check Policy&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;subsheet subsheetid="w3"&gt;&lt;name&gt;3.0 Post Payment&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;stage stageid="m1" name="Start" type="Start"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;onsuccess&gt;m2&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m2" name="Get Next Item" type="Action"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Get Next Item"/&gt;&lt;inputs&gt;&lt;input name="Queue Name" type="text" expr="[Queue Name]"/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;m3&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m3" name="Get Item Data" type="Action"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Get Item Data"/&gt;&lt;onsuccess&gt;m4&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m4" name="Route On Status" type="ChoiceStart"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;choices&gt;&lt;choice&gt;&lt;name&gt;1.0 Validate Claim&lt;/name&gt;&lt;expression&gt;[Status]="1.0 Validate Claim"&lt;/expression&gt;&lt;onsuccess&gt;m5&lt;/onsuccess&gt;&lt;/choice&gt;&lt;choice&gt;&lt;name&gt;2.0 Check Policy&lt;/name&gt;&lt;expression&gt;[Status]="2.0 Check Policy"&lt;/expression&gt;&lt;onsuccess&gt;m6&lt;/onsuccess&gt;&lt;/choice&gt;&lt;choice&gt;&lt;name&gt;3.0 Post Payment&lt;/name&gt;&lt;expression&gt;[Status]="3.0 Post Payment"&lt;/expression&gt;&lt;onsuccess&gt;m7&lt;/onsuccess&gt;&lt;/choice&gt;&lt;/choices&gt;&lt;/stage&gt;
+  &lt;stage stageid="m5" name="1.0 Validate Claim" type="SubSheet"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;subsheetref&gt;1.0 Validate Claim&lt;/subsheetref&gt;&lt;onsuccess&gt;m8&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m6" name="2.0 Check Policy" type="SubSheet"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;subsheetref&gt;2.0 Check Policy&lt;/subsheetref&gt;&lt;onsuccess&gt;m8&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m7" name="3.0 Post Payment" type="SubSheet"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;subsheetref&gt;3.0 Post Payment&lt;/subsheetref&gt;&lt;onsuccess&gt;m8&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m8" name="Mark Complete" type="Action"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Mark Completed"/&gt;&lt;onsuccess&gt;m9&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="m9" name="End" type="End"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;/stage&gt;
+  &lt;stage stageid="m0" name="Queue Name" type="Data"&gt;&lt;subsheetid&gt;w0&lt;/subsheetid&gt;&lt;datatype&gt;text&lt;/datatype&gt;&lt;initialvalue&gt;Expense Claims&lt;/initialvalue&gt;&lt;/stage&gt;
+  &lt;stage stageid="a1" name="Start" type="Start"&gt;&lt;subsheetid&gt;w1&lt;/subsheetid&gt;&lt;onsuccess&gt;a2&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="a2" name="Open Claim" type="Action"&gt;&lt;subsheetid&gt;w1&lt;/subsheetid&gt;&lt;resource object="Web - Expense Portal" action="Open Claim"/&gt;&lt;inputs&gt;&lt;input name="Claim ID" type="text" expr="[Item Key]"/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;a3&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="a3" name="Receipt Attached?" type="Decision"&gt;&lt;subsheetid&gt;w1&lt;/subsheetid&gt;&lt;decision expression="[Has Receipt]"/&gt;&lt;ontrue&gt;a4&lt;/ontrue&gt;&lt;onfalse&gt;a5&lt;/onfalse&gt;&lt;/stage&gt;
+  &lt;stage stageid="a4" name="Set Next Status" type="Action"&gt;&lt;subsheetid&gt;w1&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Update Status"/&gt;&lt;inputs&gt;&lt;input name="Status" type="text" expr='"2.0 Check Policy"'/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;a6&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="a5" name="No Receipt" type="Exception"&gt;&lt;subsheetid&gt;w1&lt;/subsheetid&gt;&lt;exception type="Business Exception" detail="Claim has no receipt attached"/&gt;&lt;/stage&gt;
+  &lt;stage stageid="a6" name="End" type="End"&gt;&lt;subsheetid&gt;w1&lt;/subsheetid&gt;&lt;/stage&gt;
+  &lt;stage stageid="b1" name="Start" type="Start"&gt;&lt;subsheetid&gt;w2&lt;/subsheetid&gt;&lt;onsuccess&gt;b2&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="b2" name="Get Policy Limit" type="Action"&gt;&lt;subsheetid&gt;w2&lt;/subsheetid&gt;&lt;resource object="Finance - Ledger API" action="Get Policy Limit"/&gt;&lt;onsuccess&gt;b3&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="b3" name="Within Limit?" type="Decision"&gt;&lt;subsheetid&gt;w2&lt;/subsheetid&gt;&lt;decision expression="[Claim Amount] &amp;lt;= [Policy Limit]"/&gt;&lt;ontrue&gt;b4&lt;/ontrue&gt;&lt;onfalse&gt;b5&lt;/onfalse&gt;&lt;/stage&gt;
+  &lt;stage stageid="b4" name="Set Next Status" type="Action"&gt;&lt;subsheetid&gt;w2&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Update Status"/&gt;&lt;inputs&gt;&lt;input name="Status" type="text" expr='"3.0 Post Payment"'/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;b6&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="b5" name="Over Limit" type="Exception"&gt;&lt;subsheetid&gt;w2&lt;/subsheetid&gt;&lt;exception type="Business Exception" detail="Claim amount is over the policy limit"/&gt;&lt;/stage&gt;
+  &lt;stage stageid="b6" name="End" type="End"&gt;&lt;subsheetid&gt;w2&lt;/subsheetid&gt;&lt;/stage&gt;
+  &lt;stage stageid="c1" name="Start" type="Start"&gt;&lt;subsheetid&gt;w3&lt;/subsheetid&gt;&lt;onsuccess&gt;c2&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="c2" name="Post To Ledger" type="Action"&gt;&lt;subsheetid&gt;w3&lt;/subsheetid&gt;&lt;resource object="Finance - Ledger API" action="Post Payment"/&gt;&lt;inputs&gt;&lt;input name="Amount" type="text" expr="[Claim Amount]"/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;c3&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="c3" name="Set Next Status" type="Action"&gt;&lt;subsheetid&gt;w3&lt;/subsheetid&gt;&lt;resource object="Internal - Work Queues" action="Update Status"/&gt;&lt;inputs&gt;&lt;input name="Status" type="text" expr='"Completed"'/&gt;&lt;/inputs&gt;&lt;onsuccess&gt;c4&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="c4" name="End" type="End"&gt;&lt;subsheetid&gt;w3&lt;/subsheetid&gt;&lt;/stage&gt;
+  &lt;stage stageid="c9" name="Ledger Error" type="Exception"&gt;&lt;subsheetid&gt;w3&lt;/subsheetid&gt;&lt;exception type="System Exception" detail="[Error Message]"/&gt;&lt;/stage&gt;
+&lt;/process&gt;</xml></process>
+    <object id="{Web - Expense Portal}" name="Web - Expense Portal"><xml>&lt;object name="Web - Expense Portal" version="1.0" bpversion="7.1.2" narrative="Portal wrapper" xmlns="http://www.blueprism.co.uk/product/process"&gt;
+  &lt;subsheet subsheetid="p1"&gt;&lt;name&gt;Launch&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;subsheet subsheetid="p2"&gt;&lt;name&gt;Open Claim&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;stage stageid="o1" name="Start" type="Start"&gt;&lt;subsheetid&gt;p1&lt;/subsheetid&gt;&lt;onsuccess&gt;o2&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="o2" name="Timeout" type="Data"&gt;&lt;subsheetid&gt;p1&lt;/subsheetid&gt;&lt;datatype&gt;number&lt;/datatype&gt;&lt;initialvalue&gt;30&lt;/initialvalue&gt;&lt;exposure&gt;Environment&lt;/exposure&gt;&lt;/stage&gt;
+  &lt;stage stageid="o3" name="Portal Not Loaded" type="Exception"&gt;&lt;subsheetid&gt;p1&lt;/subsheetid&gt;&lt;exception type="System Exception" detail="Expense portal did not load within [Timeout] seconds"/&gt;&lt;/stage&gt;
+  &lt;stage stageid="o4" name="Start" type="Start"&gt;&lt;subsheetid&gt;p2&lt;/subsheetid&gt;&lt;onsuccess&gt;o5&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="o5" name="End" type="End"&gt;&lt;subsheetid&gt;p2&lt;/subsheetid&gt;&lt;/stage&gt;
+&lt;/object&gt;</xml></object>
+    <object id="{Finance - Ledger API}" name="Finance - Ledger API"><xml>&lt;object name="Finance - Ledger API" version="1.0" bpversion="7.1.2" narrative="Ledger calls" xmlns="http://www.blueprism.co.uk/product/process"&gt;
+  &lt;subsheet subsheetid="l1"&gt;&lt;name&gt;Get Policy Limit&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;subsheet subsheetid="l2"&gt;&lt;name&gt;Post Payment&lt;/name&gt;&lt;type&gt;Normal&lt;/type&gt;&lt;/subsheet&gt;
+  &lt;stage stageid="l3" name="Start" type="Start"&gt;&lt;subsheetid&gt;l1&lt;/subsheetid&gt;&lt;onsuccess&gt;l4&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="l4" name="End" type="End"&gt;&lt;subsheetid&gt;l1&lt;/subsheetid&gt;&lt;/stage&gt;
+  &lt;stage stageid="l5" name="Start" type="Start"&gt;&lt;subsheetid&gt;l2&lt;/subsheetid&gt;&lt;onsuccess&gt;l6&lt;/onsuccess&gt;&lt;/stage&gt;
+  &lt;stage stageid="l6" name="Rejected By Ledger" type="Exception"&gt;&lt;subsheetid&gt;l2&lt;/subsheetid&gt;&lt;exception type="System Exception" detail="Ledger rejected the payment"/&gt;&lt;/stage&gt;
+&lt;/object&gt;</xml></object>
+    <work-queue id="{q1}" name="Expense Claims" key-field="ClaimID" max-attempts="3" />
+    <environment-variable name="Claims Folder" type="text" />
+    <environment-variable name="Portal URL" type="text" />
+    <environment-variable name="Timeout" type="number" value="30" />
+  </bpr:contents>
+</bpr:release>

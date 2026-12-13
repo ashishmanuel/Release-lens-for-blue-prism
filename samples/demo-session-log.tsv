@@ -1,0 +1,30 @@
+StageName	StageType	Process	Page	Object	Action	Result	ResultType	Resource Start	Direction	Name	Field	Row	Type	Value
+Start	Start	Demo - Expense Claims	Main					10/11/2026 09:00:00						
+Launch Portal	Action	Demo - Expense Claims	Main	Web - Expense Portal	Launch			10/11/2026 09:00:02						
+Login	Action	Demo - Expense Claims	Main	Web - Expense Portal	Login			10/11/2026 09:00:10						
+Get Next Item	Action	Demo - Expense Claims	Main	Blueprism.Automate.clsWorkQueuesActions	Get Next Item			10/11/2026 09:00:55						
+Read Row	Action	Demo - Expense Claims	Main	MS Excel VBO	Get Worksheet As Collection			10/11/2026 09:00:58						
+Open Claim	Action	Demo - Expense Claims	Main	Web - Expense Portal	Open Claim			10/11/2026 09:01:18						
+Open Claim	Action	Demo - Expense Claims	Main	Web - Expense Portal	Open Claim			10/11/2026 09:01:18	IN	Input Value			text	sample value, with comma
+Check Policy	Action	Demo - Expense Claims	Main	Finance - Ledger API	Get Policy Limit			10/11/2026 09:03:48						
+Post Payment	Action	Demo - Expense Claims	Main	Finance - Ledger API	Post Payment			10/11/2026 09:05:23						
+Post Payment	Action	Demo - Expense Claims	Main	Finance - Ledger API	Post Payment			10/11/2026 09:05:23	IN	Input Value			text	sample value, with comma
+Wait Confirm	Wait	Demo - Expense Claims	Main					10/11/2026 09:09:23						
+Send Mail	Action	Demo - Expense Claims	Main	Email - SMTP	Send Message			10/11/2026 09:09:43						
+Send Mail	Action	Demo - Expense Claims	Main	Email - SMTP	Send Message			10/11/2026 09:09:43	IN	Input Value			text	sample value, with comma
+Send Mail	Action	Demo - Expense Claims	Main	Email - SMTP	Send Message	ERROR: Internal : Could not connect to SMTP host on port 25	Exception	10/11/2026 09:09:51						
+Get Next Item	Action	Demo - Expense Claims	Main	Blueprism.Automate.clsWorkQueuesActions	Get Next Item			10/11/2026 09:09:58						
+Read Row	Action	Demo - Expense Claims	Main	MS Excel VBO	Get Worksheet As Collection			10/11/2026 09:10:01						
+Open Claim	Action	Demo - Expense Claims	Main	Web - Expense Portal	Open Claim			10/11/2026 09:10:30						
+Open Claim	Action	Demo - Expense Claims	Main	Web - Expense Portal	Open Claim			10/11/2026 09:10:30	IN	Input Value			text	sample value, with comma
+Check Policy	Action	Demo - Expense Claims	Main	Finance - Ledger API	Get Policy Limit			10/11/2026 09:11:10						
+Post Payment	Action	Demo - Expense Claims	Main	Finance - Ledger API	Post Payment			10/11/2026 09:12:45						
+Send Mail	Action	Demo - Expense Claims	Main	Email - SMTP	Send Message			10/11/2026 09:13:05						
+Get Next Item	Action	Demo - Expense Claims	Main	Blueprism.Automate.clsWorkQueuesActions	Get Next Item			10/11/2026 09:13:10						
+Read Row	Action	Demo - Expense Claims	Main	MS Excel VBO	Get Worksheet As Collection			10/11/2026 09:13:13						
+Open Claim	Action	Demo - Expense Claims	Main	Web - Expense Portal	Open Claim			10/11/2026 09:13:51						
+Open Claim	Action	Demo - Expense Claims	Main	Web - Expense Portal	Open Claim			10/11/2026 09:13:51	IN	Input Value			text	sample value, with comma
+Check Policy	Action	Demo - Expense Claims	Main	Finance - Ledger API	Get Policy Limit			10/11/2026 09:14:31						
+Post Payment	Action	Demo - Expense Claims	Main	Finance - Ledger API	Post Payment			10/11/2026 09:16:06						
+Send Mail	Action	Demo - Expense Claims	Main	Email - SMTP	Send Message			10/11/2026 09:16:26						
+End	End	Demo - Expense Claims	Main					10/11/2026 09:18:26						

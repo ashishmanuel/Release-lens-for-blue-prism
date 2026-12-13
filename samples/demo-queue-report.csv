@@ -1,0 +1,482 @@
+Key Value,Status,Attempt,Loaded,Completed,Exception,Exception Reason,Worktime,Resource,Tags
+CLM-10001,Exception,1,05/10/2026 08:54:00,,05/10/2026 10:04:00,Expense portal did not load within 30 seconds,174,BOT-03,Region: North
+CLM-10001,Completed,2,05/10/2026 08:54:00,05/10/2026 10:21:00,,,513,BOT-01,Region: East
+CLM-10002,Completed,1,05/10/2026 08:35:00,05/10/2026 11:33:00,,,73,BOT-03,Region: North
+CLM-10003,Completed,1,05/10/2026 16:18:00,05/10/2026 16:54:00,,,202,BOT-01,Region: North
+CLM-10004,Exception,1,05/10/2026 14:12:00,,05/10/2026 15:13:00,Claim has no receipt attached,232,BOT-02,Region: North
+CLM-10005,Completed,1,05/10/2026 11:30:00,05/10/2026 12:36:00,,,334,BOT-02,Region: East
+CLM-10006,Completed,1,05/10/2026 16:25:00,05/10/2026 19:27:00,,,245,BOT-01,Region: East
+CLM-10007,Completed,1,05/10/2026 10:53:00,05/10/2026 11:53:00,,,179,BOT-02,Region: North
+CLM-10008,Completed,1,05/10/2026 13:13:00,05/10/2026 14:56:00,,,403,BOT-03,Region: North
+CLM-10009,Completed,1,05/10/2026 08:13:00,05/10/2026 09:29:00,,,185,BOT-02,Region: North
+CLM-10010,Completed,1,05/10/2026 16:30:00,05/10/2026 18:03:00,,,88,BOT-02,Region: West
+CLM-10011,Exception,1,05/10/2026 11:34:00,,05/10/2026 13:29:00,Expense portal did not load within 30 seconds,350,BOT-02,Region: West
+CLM-10011,Completed,2,05/10/2026 11:34:00,05/10/2026 14:36:00,,,739,BOT-01,Region: East
+CLM-10012,Completed,1,05/10/2026 16:34:00,05/10/2026 19:38:00,,,279,BOT-01,Region: East
+CLM-10013,Completed,1,05/10/2026 15:41:00,05/10/2026 16:55:00,,,116,BOT-03,Region: West
+CLM-10014,Completed,1,05/10/2026 08:05:00,05/10/2026 10:55:00,,,299,BOT-03,Region: East
+CLM-10015,Completed,1,05/10/2026 08:57:00,05/10/2026 12:16:00,,,196,BOT-02,Region: West
+CLM-10016,Completed,1,05/10/2026 09:41:00,05/10/2026 12:24:00,,,194,BOT-03,Region: East
+CLM-10017,Completed,1,05/10/2026 12:05:00,05/10/2026 13:19:00,,,161,BOT-01,Region: North
+CLM-10018,Exception,1,05/10/2026 16:03:00,,05/10/2026 16:42:00,Claim has no receipt attached,310,BOT-02,Region: East
+CLM-10019,Completed,1,05/10/2026 07:59:00,05/10/2026 08:55:00,,,100,BOT-01,Region: North
+CLM-10020,Completed,1,05/10/2026 09:08:00,05/10/2026 10:25:00,,,341,BOT-03,Region: West
+CLM-10021,Completed,1,05/10/2026 10:36:00,05/10/2026 12:02:00,,,413,BOT-02,Region: North
+CLM-10022,Completed,1,05/10/2026 13:22:00,05/10/2026 15:00:00,,,121,BOT-02,Region: East
+CLM-10023,Exception,1,05/10/2026 16:27:00,,05/10/2026 19:43:00,Claim has no receipt attached,96,BOT-01,Region: West
+CLM-10024,Completed,1,05/10/2026 08:12:00,05/10/2026 09:41:00,,,308,BOT-03,Region: North
+CLM-10025,Exception,1,06/10/2026 15:04:00,,06/10/2026 16:27:00,Claim amount is over the policy limit,268,BOT-02,Region: West
+CLM-10026,Completed,1,06/10/2026 14:00:00,06/10/2026 17:22:00,,,404,BOT-01,Region: East
+CLM-10027,Completed,1,06/10/2026 13:52:00,06/10/2026 15:30:00,,,115,BOT-03,Region: West
+CLM-10028,Completed,1,06/10/2026 09:23:00,06/10/2026 10:17:00,,,187,BOT-03,Region: East
+CLM-10029,Completed,1,06/10/2026 07:51:00,06/10/2026 08:49:00,,,67,BOT-01,Region: East
+CLM-10030,Completed,1,06/10/2026 13:56:00,06/10/2026 14:46:00,,,265,BOT-01,Region: West
+CLM-10031,Completed,1,06/10/2026 11:31:00,06/10/2026 13:54:00,,,206,BOT-03,Region: North
+CLM-10032,Completed,1,06/10/2026 15:18:00,06/10/2026 18:21:00,,,89,BOT-01,Region: North
+CLM-10033,Exception,1,06/10/2026 12:21:00,,06/10/2026 15:11:00,Expense portal did not load within 30 seconds,317,BOT-03,Region: East
+CLM-10033,Completed,2,06/10/2026 12:21:00,06/10/2026 13:43:00,,,472,BOT-03,Region: East
+CLM-10034,Exception,1,06/10/2026 13:53:00,,06/10/2026 16:56:00,Expense portal did not load within 30 seconds,186,BOT-03,Region: East
+CLM-10034,Completed,2,06/10/2026 13:53:00,06/10/2026 17:46:00,,,460,BOT-03,Region: West
+CLM-10035,Completed,1,06/10/2026 11:27:00,06/10/2026 13:09:00,,,182,BOT-03,Region: North
+CLM-10036,Completed,1,06/10/2026 12:07:00,06/10/2026 12:44:00,,,97,BOT-03,Region: East
+CLM-10037,Completed,1,06/10/2026 08:15:00,06/10/2026 10:19:00,,,127,BOT-01,Region: West
+CLM-10038,Completed,1,06/10/2026 11:51:00,06/10/2026 13:43:00,,,420,BOT-03,Region: North
+CLM-10039,Completed,1,06/10/2026 07:08:00,06/10/2026 08:09:00,,,399,BOT-01,Region: West
+CLM-10040,Completed,1,06/10/2026 08:58:00,06/10/2026 10:42:00,,,139,BOT-01,Region: North
+CLM-10041,Completed,1,06/10/2026 12:51:00,06/10/2026 15:35:00,,,195,BOT-01,Region: East
+CLM-10042,Completed,1,06/10/2026 14:13:00,06/10/2026 15:21:00,,,230,BOT-02,Region: East
+CLM-10043,Exception,1,06/10/2026 14:32:00,,06/10/2026 15:35:00,Expense portal did not load within 30 seconds,64,BOT-01,Region: North
+CLM-10044,Exception,1,06/10/2026 07:36:00,,06/10/2026 10:01:00,Claim has no receipt attached,135,BOT-01,Region: West
+CLM-10045,Completed,1,06/10/2026 10:35:00,06/10/2026 13:33:00,,,241,BOT-02,Region: North
+CLM-10046,Completed,1,06/10/2026 09:38:00,06/10/2026 10:58:00,,,143,BOT-01,Region: East
+CLM-10047,Completed,1,06/10/2026 12:40:00,06/10/2026 14:18:00,,,402,BOT-03,Region: East
+CLM-10048,Completed,1,07/10/2026 07:39:00,07/10/2026 09:43:00,,,295,BOT-01,Region: East
+CLM-10049,Completed,1,07/10/2026 07:24:00,07/10/2026 08:16:00,,,202,BOT-02,Region: West
+CLM-10050,Completed,1,07/10/2026 15:41:00,07/10/2026 17:40:00,,,334,BOT-01,Region: West
+CLM-10051,Completed,1,07/10/2026 10:02:00,07/10/2026 11:04:00,,,79,BOT-02,Region: North
+CLM-10052,Completed,1,07/10/2026 12:21:00,07/10/2026 14:34:00,,,119,BOT-01,Region: West
+CLM-10053,Exception,1,07/10/2026 07:45:00,,07/10/2026 11:15:00,Expense portal did not load within 30 seconds,335,BOT-03,Region: North
+CLM-10053,Completed,2,07/10/2026 07:45:00,07/10/2026 09:40:00,,,738,BOT-01,Region: North
+CLM-10054,Completed,1,07/10/2026 12:38:00,07/10/2026 14:29:00,,,123,BOT-03,Region: West
+CLM-10055,Completed,1,07/10/2026 12:34:00,07/10/2026 13:58:00,,,125,BOT-02,Region: North
+CLM-10056,Completed,1,07/10/2026 09:58:00,07/10/2026 10:33:00,,,340,BOT-01,Region: West
+CLM-10057,Completed,1,07/10/2026 16:53:00,07/10/2026 19:21:00,,,286,BOT-03,Region: West
+CLM-10058,Completed,1,07/10/2026 09:53:00,07/10/2026 13:10:00,,,399,BOT-01,Region: East
+CLM-10059,Completed,1,07/10/2026 12:17:00,07/10/2026 13:03:00,,,72,BOT-02,Region: North
+CLM-10060,Completed,1,07/10/2026 08:14:00,07/10/2026 09:38:00,,,354,BOT-02,Region: West
+CLM-10061,Completed,1,07/10/2026 13:49:00,07/10/2026 14:51:00,,,62,BOT-01,Region: East
+CLM-10062,Completed,1,07/10/2026 15:50:00,07/10/2026 18:21:00,,,122,BOT-02,Region: North
+CLM-10063,Completed,1,07/10/2026 16:03:00,07/10/2026 19:14:00,,,286,BOT-03,Region: West
+CLM-10064,Completed,1,07/10/2026 16:21:00,07/10/2026 18:51:00,,,303,BOT-01,Region: North
+CLM-10065,Completed,1,07/10/2026 11:43:00,07/10/2026 13:19:00,,,380,BOT-01,Region: North
+CLM-10066,Completed,1,07/10/2026 11:52:00,07/10/2026 12:47:00,,,336,BOT-01,Region: West
+CLM-10067,Completed,1,07/10/2026 09:36:00,07/10/2026 11:35:00,,,268,BOT-02,Region: East
+CLM-10068,Completed,1,08/10/2026 14:10:00,08/10/2026 14:50:00,,,416,BOT-03,Region: West
+CLM-10069,Exception,1,08/10/2026 15:08:00,,08/10/2026 17:30:00,Expense portal did not load within 30 seconds,259,BOT-03,Region: North
+CLM-10069,Completed,2,08/10/2026 15:08:00,08/10/2026 17:09:00,,,627,BOT-02,Region: West
+CLM-10070,Exception,1,08/10/2026 15:17:00,,08/10/2026 17:35:00,Expense portal did not load within 30 seconds,407,BOT-02,Region: East
+CLM-10070,Exception,2,08/10/2026 15:17:00,,08/10/2026 18:38:00,Claim has no receipt attached,785,BOT-03,Region: North
+CLM-10071,Exception,1,08/10/2026 07:27:00,,08/10/2026 08:48:00,Expense portal did not load within 30 seconds,296,BOT-02,Region: West
+CLM-10071,Completed,2,08/10/2026 07:27:00,08/10/2026 10:28:00,,,464,BOT-02,Region: West
+CLM-10072,Exception,1,08/10/2026 14:11:00,,08/10/2026 17:04:00,Ledger rejected the payment,69,BOT-01,Region: North
+CLM-10073,Completed,1,08/10/2026 08:10:00,08/10/2026 09:48:00,,,75,BOT-01,Region: North
+CLM-10074,Completed,1,08/10/2026 09:36:00,08/10/2026 12:35:00,,,118,BOT-02,Region: North
+CLM-10075,Completed,1,08/10/2026 11:22:00,08/10/2026 12:26:00,,,370,BOT-01,Region: West
+CLM-10076,Completed,1,08/10/2026 08:50:00,08/10/2026 12:18:00,,,354,BOT-02,Region: West
+CLM-10077,Exception,1,08/10/2026 10:23:00,,08/10/2026 12:00:00,Expense portal did not load within 30 seconds,381,BOT-02,Region: North
+CLM-10077,Completed,2,08/10/2026 10:23:00,08/10/2026 11:58:00,,,748,BOT-03,Region: East
+CLM-10078,Completed,1,08/10/2026 12:55:00,08/10/2026 15:39:00,,,95,BOT-01,Region: West
+CLM-10079,Exception,1,08/10/2026 15:21:00,,08/10/2026 17:53:00,Expense portal did not load within 30 seconds,385,BOT-02,Region: East
+CLM-10079,Completed,2,08/10/2026 15:21:00,08/10/2026 19:12:00,,,712,BOT-03,Region: West
+CLM-10080,Completed,1,08/10/2026 14:56:00,08/10/2026 16:53:00,,,197,BOT-01,Region: West
+CLM-10081,Completed,1,08/10/2026 14:41:00,08/10/2026 18:07:00,,,372,BOT-01,Region: West
+CLM-10082,Completed,1,08/10/2026 12:32:00,08/10/2026 14:34:00,,,192,BOT-03,Region: North
+CLM-10083,Completed,1,08/10/2026 11:42:00,08/10/2026 12:38:00,,,157,BOT-02,Region: West
+CLM-10084,Completed,1,08/10/2026 16:28:00,08/10/2026 19:08:00,,,390,BOT-01,Region: East
+CLM-10085,Completed,1,09/10/2026 10:46:00,09/10/2026 13:49:00,,,399,BOT-03,Region: North
+CLM-10086,Completed,1,09/10/2026 12:52:00,09/10/2026 14:57:00,,,229,BOT-02,Region: West
+CLM-10087,Completed,1,09/10/2026 11:17:00,09/10/2026 12:22:00,,,221,BOT-03,Region: East
+CLM-10088,Completed,1,09/10/2026 10:16:00,09/10/2026 13:05:00,,,361,BOT-01,Region: East
+CLM-10089,Exception,1,09/10/2026 12:03:00,,09/10/2026 14:54:00,Claim has no receipt attached,67,BOT-01,Region: North
+CLM-10090,Completed,1,09/10/2026 11:59:00,09/10/2026 13:00:00,,,311,BOT-03,Region: West
+CLM-10091,Completed,1,09/10/2026 15:00:00,09/10/2026 16:39:00,,,86,BOT-02,Region: East
+CLM-10092,Exception,1,09/10/2026 08:06:00,,09/10/2026 11:36:00,Claim has no receipt attached,382,BOT-03,Region: West
+CLM-10093,Completed,1,09/10/2026 08:27:00,09/10/2026 11:37:00,,,273,BOT-03,Region: East
+CLM-10094,Completed,1,09/10/2026 15:55:00,09/10/2026 19:00:00,,,212,BOT-02,Region: North
+CLM-10095,Completed,1,09/10/2026 08:01:00,09/10/2026 11:16:00,,,166,BOT-03,Region: East
+CLM-10096,Completed,1,09/10/2026 09:40:00,09/10/2026 10:15:00,,,140,BOT-03,Region: North
+CLM-10097,Exception,1,09/10/2026 15:01:00,,09/10/2026 17:32:00,Claim has no receipt attached,204,BOT-02,Region: North
+CLM-10098,Completed,1,09/10/2026 10:22:00,09/10/2026 11:35:00,,,391,BOT-01,Region: East
+CLM-10099,Completed,1,09/10/2026 08:01:00,09/10/2026 09:49:00,,,351,BOT-02,Region: North
+CLM-10100,Completed,1,09/10/2026 12:11:00,09/10/2026 15:04:00,,,316,BOT-01,Region: North
+CLM-10101,Exception,1,09/10/2026 07:40:00,,09/10/2026 09:19:00,Claim has no receipt attached,369,BOT-03,Region: North
+CLM-10102,Exception,1,09/10/2026 07:21:00,,09/10/2026 10:23:00,Expense portal did not load within 30 seconds,197,BOT-02,Region: North
+CLM-10103,Completed,1,10/10/2026 11:44:00,10/10/2026 14:24:00,,,385,BOT-02,Region: West
+CLM-10104,Completed,1,10/10/2026 13:58:00,10/10/2026 15:57:00,,,142,BOT-02,Region: West
+CLM-10105,Completed,1,10/10/2026 13:50:00,10/10/2026 14:47:00,,,292,BOT-02,Region: East
+CLM-10106,Completed,1,10/10/2026 13:53:00,10/10/2026 17:16:00,,,60,BOT-02,Region: West
+CLM-10107,Completed,1,10/10/2026 07:55:00,10/10/2026 11:10:00,,,315,BOT-01,Region: East
+CLM-10108,Exception,1,11/10/2026 16:22:00,,11/10/2026 19:01:00,Ledger rejected the payment,417,BOT-03,Region: East
+CLM-10109,Exception,1,11/10/2026 09:42:00,,11/10/2026 10:40:00,Expense portal did not load within 30 seconds,268,BOT-01,Region: West
+CLM-10109,Completed,2,11/10/2026 09:42:00,11/10/2026 13:32:00,,,388,BOT-02,Region: North
+CLM-10110,Completed,1,11/10/2026 11:58:00,11/10/2026 14:33:00,,,307,BOT-03,Region: East
+CLM-10111,Completed,1,11/10/2026 13:32:00,11/10/2026 14:24:00,,,129,BOT-02,Region: West
+CLM-10112,Exception,1,12/10/2026 15:39:00,,12/10/2026 18:44:00,Expense portal did not load within 30 seconds,212,BOT-03,Region: West
+CLM-10112,Completed,2,12/10/2026 15:39:00,12/10/2026 18:38:00,,,348,BOT-02,Region: West
+CLM-10113,Completed,1,12/10/2026 16:25:00,12/10/2026 17:48:00,,,224,BOT-01,Region: North
+CLM-10114,Completed,1,12/10/2026 13:32:00,12/10/2026 15:28:00,,,82,BOT-03,Region: West
+CLM-10115,Completed,1,12/10/2026 13:35:00,12/10/2026 14:48:00,,,393,BOT-01,Region: East
+CLM-10116,Exception,1,12/10/2026 15:34:00,,12/10/2026 18:01:00,Ledger rejected the payment,111,BOT-01,Region: North
+CLM-10117,Completed,1,12/10/2026 09:27:00,12/10/2026 10:21:00,,,139,BOT-02,Region: West
+CLM-10118,Completed,1,12/10/2026 13:47:00,12/10/2026 16:38:00,,,405,BOT-02,Region: North
+CLM-10119,Exception,1,12/10/2026 15:19:00,,12/10/2026 16:54:00,Expense portal did not load within 30 seconds,95,BOT-02,Region: East
+CLM-10119,Completed,2,12/10/2026 15:19:00,12/10/2026 18:15:00,,,201,BOT-03,Region: North
+CLM-10120,Completed,1,12/10/2026 08:42:00,12/10/2026 09:28:00,,,74,BOT-01,Region: West
+CLM-10121,Completed,1,12/10/2026 13:07:00,12/10/2026 15:27:00,,,331,BOT-01,Region: East
+CLM-10122,Exception,1,12/10/2026 09:59:00,,12/10/2026 13:28:00,Expense portal did not load within 30 seconds,377,BOT-03,Region: East
+CLM-10122,Completed,2,12/10/2026 09:59:00,12/10/2026 13:02:00,,,555,BOT-02,Region: West
+CLM-10123,Completed,1,12/10/2026 07:09:00,12/10/2026 10:37:00,,,207,BOT-01,Region: West
+CLM-10124,Completed,1,12/10/2026 12:53:00,12/10/2026 14:32:00,,,277,BOT-02,Region: East
+CLM-10125,Completed,1,12/10/2026 13:33:00,12/10/2026 16:34:00,,,255,BOT-02,Region: North
+CLM-10126,Exception,1,12/10/2026 12:02:00,,12/10/2026 13:47:00,Expense portal did not load within 30 seconds,262,BOT-03,Region: North
+CLM-10126,Completed,2,12/10/2026 12:02:00,12/10/2026 15:42:00,,,347,BOT-02,Region: East
+CLM-10127,Completed,1,12/10/2026 13:00:00,12/10/2026 16:28:00,,,188,BOT-03,Region: North
+CLM-10128,Completed,1,12/10/2026 09:20:00,12/10/2026 10:05:00,,,390,BOT-02,Region: East
+CLM-10129,Completed,1,12/10/2026 16:53:00,12/10/2026 18:51:00,,,211,BOT-01,Region: East
+CLM-10130,Completed,1,12/10/2026 09:15:00,12/10/2026 12:05:00,,,247,BOT-02,Region: East
+CLM-10131,Completed,1,12/10/2026 11:23:00,12/10/2026 13:24:00,,,211,BOT-02,Region: East
+CLM-10132,Completed,1,12/10/2026 09:24:00,12/10/2026 12:51:00,,,406,BOT-03,Region: West
+CLM-10133,Exception,1,12/10/2026 08:32:00,,12/10/2026 09:38:00,Expense portal did not load within 30 seconds,334,BOT-03,Region: North
+CLM-10133,Completed,2,12/10/2026 08:32:00,12/10/2026 10:44:00,,,738,BOT-03,Region: West
+CLM-10134,Completed,1,12/10/2026 08:50:00,12/10/2026 11:48:00,,,377,BOT-03,Region: East
+CLM-10135,Completed,1,12/10/2026 08:04:00,12/10/2026 09:56:00,,,418,BOT-01,Region: East
+CLM-10136,Exception,1,12/10/2026 07:46:00,,12/10/2026 08:50:00,Expense portal did not load within 30 seconds,312,BOT-01,Region: West
+CLM-10137,Completed,1,12/10/2026 14:44:00,12/10/2026 17:37:00,,,416,BOT-03,Region: North
+CLM-10138,Completed,1,13/10/2026 14:04:00,13/10/2026 16:23:00,,,375,BOT-02,Region: East
+CLM-10139,Exception,1,13/10/2026 13:19:00,,13/10/2026 15:26:00,Claim amount is over the policy limit,180,BOT-03,Region: North
+CLM-10140,Exception,1,13/10/2026 13:07:00,,13/10/2026 15:38:00,Expense portal did not load within 30 seconds,122,BOT-01,Region: North
+CLM-10140,Completed,2,13/10/2026 13:07:00,13/10/2026 16:44:00,,,509,BOT-01,Region: West
+CLM-10141,Completed,1,13/10/2026 11:09:00,13/10/2026 12:01:00,,,165,BOT-03,Region: East
+CLM-10142,Completed,1,13/10/2026 17:00:00,13/10/2026 18:12:00,,,228,BOT-03,Region: East
+CLM-10143,Completed,1,13/10/2026 11:43:00,13/10/2026 14:36:00,,,126,BOT-01,Region: East
+CLM-10144,Completed,1,13/10/2026 07:26:00,13/10/2026 10:31:00,,,181,BOT-01,Region: West
+CLM-10145,Completed,1,13/10/2026 07:53:00,13/10/2026 08:44:00,,,118,BOT-02,Region: North
+CLM-10146,Completed,1,13/10/2026 08:51:00,13/10/2026 09:37:00,,,374,BOT-03,Region: North
+CLM-10147,Completed,1,13/10/2026 12:08:00,13/10/2026 14:45:00,,,91,BOT-02,Region: North
+CLM-10148,Completed,1,13/10/2026 08:50:00,13/10/2026 09:45:00,,,97,BOT-01,Region: East
+CLM-10149,Completed,1,13/10/2026 09:09:00,13/10/2026 11:07:00,,,340,BOT-03,Region: North
+CLM-10150,Completed,1,13/10/2026 12:01:00,13/10/2026 13:05:00,,,110,BOT-03,Region: North
+CLM-10151,Completed,1,13/10/2026 10:40:00,13/10/2026 12:41:00,,,271,BOT-02,Region: West
+CLM-10152,Completed,1,13/10/2026 08:37:00,13/10/2026 10:47:00,,,190,BOT-03,Region: West
+CLM-10153,Exception,1,13/10/2026 08:08:00,,13/10/2026 09:07:00,Expense portal did not load within 30 seconds,281,BOT-02,Region: East
+CLM-10153,Completed,2,13/10/2026 08:08:00,13/10/2026 09:28:00,,,625,BOT-03,Region: North
+CLM-10154,Completed,1,14/10/2026 09:05:00,14/10/2026 09:53:00,,,276,BOT-03,Region: West
+CLM-10155,Exception,1,14/10/2026 13:00:00,,14/10/2026 16:23:00,Expense portal did not load within 30 seconds,139,BOT-01,Region: West
+CLM-10155,Exception,2,14/10/2026 13:00:00,,14/10/2026 15:39:00,Claim has no receipt attached,483,BOT-01,Region: West
+CLM-10156,Completed,1,14/10/2026 16:34:00,14/10/2026 20:01:00,,,374,BOT-01,Region: North
+CLM-10157,Exception,1,14/10/2026 11:33:00,,14/10/2026 13:34:00,Expense portal did not load within 30 seconds,218,BOT-01,Region: East
+CLM-10157,Completed,2,14/10/2026 11:33:00,14/10/2026 15:26:00,,,567,BOT-01,Region: North
+CLM-10158,Exception,1,14/10/2026 07:31:00,,14/10/2026 09:53:00,Expense portal did not load within 30 seconds,252,BOT-01,Region: West
+CLM-10158,Completed,2,14/10/2026 07:31:00,14/10/2026 09:59:00,,,471,BOT-03,Region: North
+CLM-10159,Completed,1,14/10/2026 08:26:00,14/10/2026 09:13:00,,,376,BOT-02,Region: West
+CLM-10160,Completed,1,14/10/2026 14:14:00,14/10/2026 15:44:00,,,199,BOT-01,Region: West
+CLM-10161,Exception,1,14/10/2026 14:20:00,,14/10/2026 16:59:00,Expense portal did not load within 30 seconds,363,BOT-02,Region: East
+CLM-10161,Completed,2,14/10/2026 14:20:00,14/10/2026 17:06:00,,,535,BOT-01,Region: East
+CLM-10162,Completed,1,14/10/2026 10:29:00,14/10/2026 12:09:00,,,130,BOT-01,Region: East
+CLM-10163,Completed,1,14/10/2026 15:29:00,14/10/2026 18:20:00,,,254,BOT-03,Region: North
+CLM-10164,Exception,1,14/10/2026 13:02:00,,14/10/2026 15:28:00,Expense portal did not load within 30 seconds,81,BOT-01,Region: West
+CLM-10164,Completed,2,14/10/2026 13:02:00,14/10/2026 15:56:00,,,435,BOT-03,Region: North
+CLM-10165,Completed,1,14/10/2026 14:07:00,14/10/2026 15:25:00,,,226,BOT-03,Region: West
+CLM-10166,Exception,1,14/10/2026 13:10:00,,14/10/2026 15:36:00,Expense portal did not load within 30 seconds,184,BOT-03,Region: East
+CLM-10166,Completed,2,14/10/2026 13:10:00,14/10/2026 15:34:00,,,446,BOT-01,Region: West
+CLM-10167,Exception,1,14/10/2026 09:52:00,,14/10/2026 12:37:00,Expense portal did not load within 30 seconds,331,BOT-02,Region: West
+CLM-10167,Completed,2,14/10/2026 09:52:00,14/10/2026 11:34:00,,,721,BOT-01,Region: West
+CLM-10168,Completed,1,14/10/2026 10:22:00,14/10/2026 11:16:00,,,395,BOT-03,Region: West
+CLM-10169,Completed,1,14/10/2026 14:55:00,14/10/2026 18:24:00,,,289,BOT-03,Region: North
+CLM-10170,Exception,1,14/10/2026 12:30:00,,14/10/2026 14:57:00,Claim has no receipt attached,137,BOT-02,Region: West
+CLM-10171,Exception,1,14/10/2026 07:57:00,,14/10/2026 10:27:00,Claim has no receipt attached,296,BOT-02,Region: East
+CLM-10172,Completed,1,14/10/2026 08:32:00,14/10/2026 11:35:00,,,296,BOT-03,Region: East
+CLM-10173,Completed,1,15/10/2026 16:45:00,15/10/2026 19:28:00,,,303,BOT-01,Region: West
+CLM-10174,Completed,1,15/10/2026 08:45:00,15/10/2026 11:29:00,,,103,BOT-01,Region: East
+CLM-10175,Completed,1,15/10/2026 14:28:00,15/10/2026 15:43:00,,,372,BOT-02,Region: West
+CLM-10176,Completed,1,15/10/2026 13:58:00,15/10/2026 17:14:00,,,86,BOT-01,Region: West
+CLM-10177,Completed,1,15/10/2026 08:36:00,15/10/2026 11:59:00,,,189,BOT-03,Region: East
+CLM-10178,Exception,1,15/10/2026 12:41:00,,15/10/2026 14:35:00,Expense portal did not load within 30 seconds,239,BOT-03,Region: North
+CLM-10178,Completed,2,15/10/2026 12:41:00,15/10/2026 14:19:00,,,499,BOT-01,Region: West
+CLM-10179,Completed,1,15/10/2026 16:32:00,15/10/2026 19:58:00,,,125,BOT-03,Region: North
+CLM-10180,Exception,1,15/10/2026 15:59:00,,15/10/2026 18:06:00,Expense portal did not load within 30 seconds,320,BOT-02,Region: East
+CLM-10180,Completed,2,15/10/2026 15:59:00,15/10/2026 18:31:00,,,489,BOT-02,Region: East
+CLM-10181,Completed,1,15/10/2026 10:51:00,15/10/2026 11:51:00,,,211,BOT-03,Region: North
+CLM-10182,Exception,1,15/10/2026 15:59:00,,15/10/2026 17:07:00,Expense portal did not load within 30 seconds,376,BOT-01,Region: East
+CLM-10182,Completed,2,15/10/2026 15:59:00,15/10/2026 19:43:00,,,528,BOT-01,Region: North
+CLM-10183,Exception,1,15/10/2026 14:28:00,,15/10/2026 16:56:00,Expense portal did not load within 30 seconds,181,BOT-03,Region: West
+CLM-10183,Completed,2,15/10/2026 14:28:00,15/10/2026 17:49:00,,,360,BOT-02,Region: East
+CLM-10184,Completed,1,15/10/2026 13:16:00,15/10/2026 15:49:00,,,285,BOT-02,Region: North
+CLM-10185,Completed,1,15/10/2026 16:00:00,15/10/2026 19:09:00,,,162,BOT-02,Region: East
+CLM-10186,Completed,1,15/10/2026 15:12:00,15/10/2026 17:59:00,,,112,BOT-02,Region: East
+CLM-10187,Exception,1,15/10/2026 09:44:00,,15/10/2026 12:10:00,Ledger rejected the payment,135,BOT-02,Region: West
+CLM-10188,Completed,1,15/10/2026 07:27:00,15/10/2026 09:02:00,,,251,BOT-01,Region: West
+CLM-10189,Exception,1,15/10/2026 10:49:00,,15/10/2026 12:49:00,Expense portal did not load within 30 seconds,392,BOT-01,Region: East
+CLM-10189,Completed,2,15/10/2026 10:49:00,15/10/2026 13:54:00,,,598,BOT-01,Region: North
+CLM-10190,Exception,1,15/10/2026 15:00:00,,15/10/2026 15:39:00,Expense portal did not load within 30 seconds,100,BOT-01,Region: North
+CLM-10190,Completed,2,15/10/2026 15:00:00,15/10/2026 18:20:00,,,471,BOT-02,Region: East
+CLM-10191,Completed,1,15/10/2026 12:08:00,15/10/2026 15:22:00,,,387,BOT-01,Region: West
+CLM-10192,Exception,1,15/10/2026 16:08:00,,15/10/2026 17:19:00,Expense portal did not load within 30 seconds,183,BOT-01,Region: North
+CLM-10192,Completed,2,15/10/2026 16:08:00,15/10/2026 18:14:00,,,423,BOT-01,Region: North
+CLM-10193,Completed,1,15/10/2026 08:27:00,15/10/2026 11:21:00,,,329,BOT-03,Region: North
+CLM-10194,Completed,1,16/10/2026 13:39:00,16/10/2026 15:49:00,,,258,BOT-01,Region: West
+CLM-10195,Completed,1,16/10/2026 08:09:00,16/10/2026 09:10:00,,,381,BOT-03,Region: West
+CLM-10196,Exception,1,16/10/2026 09:16:00,,16/10/2026 10:35:00,Expense portal did not load within 30 seconds,389,BOT-03,Region: West
+CLM-10196,Completed,2,16/10/2026 09:16:00,16/10/2026 12:23:00,,,805,BOT-01,Region: East
+CLM-10197,Exception,1,16/10/2026 14:48:00,,16/10/2026 15:33:00,Expense portal did not load within 30 seconds,162,BOT-02,Region: North
+CLM-10197,Completed,2,16/10/2026 14:48:00,16/10/2026 18:12:00,,,425,BOT-01,Region: North
+CLM-10198,Completed,1,16/10/2026 10:15:00,16/10/2026 13:37:00,,,84,BOT-01,Region: West
+CLM-10199,Completed,1,16/10/2026 14:27:00,16/10/2026 16:28:00,,,257,BOT-02,Region: North
+CLM-10200,Completed,1,16/10/2026 15:29:00,16/10/2026 16:25:00,,,196,BOT-01,Region: West
+CLM-10201,Completed,1,16/10/2026 10:04:00,16/10/2026 12:02:00,,,100,BOT-02,Region: West
+CLM-10202,Completed,1,16/10/2026 14:16:00,16/10/2026 15:01:00,,,288,BOT-02,Region: North
+CLM-10203,Completed,1,16/10/2026 14:25:00,16/10/2026 15:19:00,,,89,BOT-02,Region: West
+CLM-10204,Completed,1,16/10/2026 15:45:00,16/10/2026 16:56:00,,,75,BOT-03,Region: West
+CLM-10205,Completed,1,16/10/2026 07:35:00,16/10/2026 09:43:00,,,390,BOT-03,Region: East
+CLM-10206,Completed,1,16/10/2026 09:37:00,16/10/2026 12:05:00,,,250,BOT-03,Region: East
+CLM-10207,Completed,1,16/10/2026 16:02:00,16/10/2026 17:40:00,,,202,BOT-01,Region: North
+CLM-10208,Completed,1,17/10/2026 15:31:00,17/10/2026 17:13:00,,,120,BOT-03,Region: West
+CLM-10209,Exception,1,17/10/2026 10:39:00,,17/10/2026 12:05:00,Expense portal did not load within 30 seconds,311,BOT-02,Region: East
+CLM-10210,Completed,1,17/10/2026 14:35:00,17/10/2026 18:00:00,,,223,BOT-01,Region: North
+CLM-10211,Completed,1,18/10/2026 11:57:00,18/10/2026 15:15:00,,,418,BOT-02,Region: North
+CLM-10212,Completed,1,18/10/2026 10:49:00,18/10/2026 12:24:00,,,131,BOT-01,Region: West
+CLM-10213,Completed,1,18/10/2026 16:27:00,18/10/2026 17:35:00,,,342,BOT-01,Region: East
+CLM-10214,Completed,1,18/10/2026 12:16:00,18/10/2026 15:05:00,,,305,BOT-02,Region: North
+CLM-10215,Completed,1,18/10/2026 08:15:00,18/10/2026 10:45:00,,,97,BOT-03,Region: West
+CLM-10216,Completed,1,18/10/2026 09:11:00,18/10/2026 12:16:00,,,387,BOT-01,Region: West
+CLM-10217,Completed,1,19/10/2026 07:56:00,19/10/2026 09:13:00,,,215,BOT-03,Region: East
+CLM-10218,Completed,1,19/10/2026 12:54:00,19/10/2026 13:49:00,,,205,BOT-03,Region: North
+CLM-10219,Completed,1,19/10/2026 11:41:00,19/10/2026 12:39:00,,,333,BOT-01,Region: North
+CLM-10220,Completed,1,19/10/2026 16:54:00,19/10/2026 18:55:00,,,369,BOT-03,Region: East
+CLM-10221,Exception,1,19/10/2026 07:29:00,,19/10/2026 09:11:00,Expense portal did not load within 30 seconds,355,BOT-03,Region: West
+CLM-10221,Exception,2,19/10/2026 07:29:00,,19/10/2026 11:17:00,Expense portal did not load within 30 seconds,731,BOT-03,Region: West
+CLM-10222,Completed,1,19/10/2026 12:09:00,19/10/2026 14:27:00,,,410,BOT-01,Region: North
+CLM-10223,Completed,1,19/10/2026 08:01:00,19/10/2026 09:28:00,,,297,BOT-01,Region: West
+CLM-10224,Completed,1,19/10/2026 12:26:00,19/10/2026 13:34:00,,,264,BOT-03,Region: North
+CLM-10225,Completed,1,19/10/2026 08:48:00,19/10/2026 11:18:00,,,196,BOT-01,Region: East
+CLM-10226,Completed,1,19/10/2026 11:57:00,19/10/2026 13:35:00,,,274,BOT-01,Region: West
+CLM-10227,Completed,1,19/10/2026 16:51:00,19/10/2026 19:33:00,,,141,BOT-02,Region: West
+CLM-10228,Completed,1,19/10/2026 12:15:00,19/10/2026 14:59:00,,,261,BOT-01,Region: East
+CLM-10229,Completed,1,19/10/2026 16:57:00,19/10/2026 20:04:00,,,313,BOT-03,Region: North
+CLM-10230,Exception,1,19/10/2026 15:01:00,,19/10/2026 17:26:00,Expense portal did not load within 30 seconds,115,BOT-02,Region: North
+CLM-10230,Completed,2,19/10/2026 15:01:00,19/10/2026 17:49:00,,,362,BOT-02,Region: East
+CLM-10231,Completed,1,19/10/2026 16:43:00,19/10/2026 17:36:00,,,207,BOT-02,Region: North
+CLM-10232,Exception,1,19/10/2026 11:46:00,,19/10/2026 12:51:00,Claim has no receipt attached,372,BOT-02,Region: West
+CLM-10233,Completed,1,19/10/2026 16:31:00,19/10/2026 19:40:00,,,161,BOT-03,Region: East
+CLM-10234,Exception,1,19/10/2026 07:46:00,,19/10/2026 10:33:00,Expense portal did not load within 30 seconds,302,BOT-03,Region: North
+CLM-10234,Completed,2,19/10/2026 07:46:00,19/10/2026 10:14:00,,,433,BOT-02,Region: East
+CLM-10235,Completed,1,19/10/2026 13:42:00,19/10/2026 16:48:00,,,213,BOT-03,Region: North
+CLM-10236,Completed,1,19/10/2026 15:21:00,19/10/2026 17:30:00,,,68,BOT-01,Region: West
+CLM-10237,Exception,1,19/10/2026 16:57:00,,19/10/2026 20:13:00,Claim amount is over the policy limit,412,BOT-03,Region: North
+CLM-10238,Completed,1,19/10/2026 16:51:00,19/10/2026 18:09:00,,,305,BOT-03,Region: North
+CLM-10239,Completed,1,20/10/2026 13:29:00,20/10/2026 16:30:00,,,76,BOT-01,Region: East
+CLM-10240,Completed,1,20/10/2026 07:19:00,20/10/2026 08:46:00,,,271,BOT-03,Region: West
+CLM-10241,Completed,1,20/10/2026 08:03:00,20/10/2026 10:01:00,,,347,BOT-02,Region: North
+CLM-10242,Completed,1,20/10/2026 13:25:00,20/10/2026 15:27:00,,,332,BOT-03,Region: North
+CLM-10243,Completed,1,20/10/2026 11:30:00,20/10/2026 13:16:00,,,186,BOT-01,Region: West
+CLM-10244,Completed,1,20/10/2026 11:55:00,20/10/2026 13:51:00,,,310,BOT-03,Region: North
+CLM-10245,Completed,1,20/10/2026 11:40:00,20/10/2026 13:52:00,,,338,BOT-02,Region: West
+CLM-10246,Completed,1,20/10/2026 09:29:00,20/10/2026 11:32:00,,,100,BOT-03,Region: West
+CLM-10247,Completed,1,20/10/2026 15:10:00,20/10/2026 18:08:00,,,198,BOT-01,Region: East
+CLM-10248,Completed,1,20/10/2026 17:00:00,20/10/2026 18:32:00,,,331,BOT-01,Region: East
+CLM-10249,Exception,1,20/10/2026 14:03:00,,20/10/2026 15:13:00,Claim amount is over the policy limit,408,BOT-01,Region: West
+CLM-10250,Completed,1,20/10/2026 15:07:00,20/10/2026 17:04:00,,,207,BOT-01,Region: East
+CLM-10251,Completed,1,20/10/2026 16:47:00,20/10/2026 18:06:00,,,79,BOT-01,Region: East
+CLM-10252,Exception,1,20/10/2026 13:46:00,,20/10/2026 14:30:00,Claim amount is over the policy limit,208,BOT-01,Region: West
+CLM-10253,Completed,1,20/10/2026 11:51:00,20/10/2026 14:32:00,,,328,BOT-01,Region: North
+CLM-10254,Completed,1,20/10/2026 14:59:00,20/10/2026 16:15:00,,,229,BOT-03,Region: West
+CLM-10255,Exception,1,20/10/2026 10:10:00,,20/10/2026 13:10:00,Expense portal did not load within 30 seconds,211,BOT-01,Region: East
+CLM-10255,Completed,2,20/10/2026 10:10:00,20/10/2026 13:58:00,,,583,BOT-02,Region: North
+CLM-10256,Exception,1,20/10/2026 12:35:00,,20/10/2026 13:45:00,Expense portal did not load within 30 seconds,154,BOT-01,Region: East
+CLM-10256,Completed,2,20/10/2026 12:35:00,20/10/2026 15:18:00,,,347,BOT-02,Region: West
+CLM-10257,Completed,1,20/10/2026 12:09:00,20/10/2026 15:31:00,,,193,BOT-01,Region: East
+CLM-10258,Completed,1,20/10/2026 09:01:00,20/10/2026 11:44:00,,,411,BOT-03,Region: West
+CLM-10259,Completed,1,20/10/2026 09:00:00,20/10/2026 12:12:00,,,248,BOT-01,Region: West
+CLM-10260,Completed,1,20/10/2026 09:36:00,20/10/2026 11:57:00,,,251,BOT-02,Region: North
+CLM-10261,Completed,1,20/10/2026 10:43:00,20/10/2026 11:38:00,,,365,BOT-03,Region: North
+CLM-10262,Exception,1,20/10/2026 13:10:00,,20/10/2026 16:05:00,Expense portal did not load within 30 seconds,91,BOT-01,Region: North
+CLM-10262,Completed,2,20/10/2026 13:10:00,20/10/2026 14:53:00,,,425,BOT-03,Region: West
+CLM-10263,Completed,1,20/10/2026 08:59:00,20/10/2026 09:57:00,,,310,BOT-02,Region: East
+CLM-10264,Completed,1,20/10/2026 14:44:00,20/10/2026 15:33:00,,,348,BOT-03,Region: West
+CLM-10265,Exception,1,21/10/2026 07:22:00,,21/10/2026 10:25:00,Claim has no receipt attached,171,BOT-03,Region: East
+CLM-10266,Exception,1,21/10/2026 16:14:00,,21/10/2026 18:49:00,Claim has no receipt attached,95,BOT-01,Region: North
+CLM-10267,Completed,1,21/10/2026 14:10:00,21/10/2026 16:21:00,,,289,BOT-03,Region: North
+CLM-10268,Completed,1,21/10/2026 16:12:00,21/10/2026 17:32:00,,,120,BOT-02,Region: North
+CLM-10269,Completed,1,21/10/2026 09:10:00,21/10/2026 09:50:00,,,61,BOT-02,Region: North
+CLM-10270,Completed,1,21/10/2026 16:17:00,21/10/2026 17:55:00,,,177,BOT-01,Region: West
+CLM-10271,Completed,1,21/10/2026 10:13:00,21/10/2026 10:56:00,,,117,BOT-02,Region: North
+CLM-10272,Completed,1,21/10/2026 07:16:00,21/10/2026 07:59:00,,,364,BOT-03,Region: North
+CLM-10273,Completed,1,21/10/2026 07:49:00,21/10/2026 09:23:00,,,284,BOT-01,Region: East
+CLM-10274,Completed,1,21/10/2026 15:35:00,21/10/2026 17:31:00,,,354,BOT-03,Region: West
+CLM-10275,Completed,1,21/10/2026 11:02:00,21/10/2026 13:50:00,,,398,BOT-02,Region: West
+CLM-10276,Completed,1,21/10/2026 08:02:00,21/10/2026 11:17:00,,,149,BOT-03,Region: West
+CLM-10277,Completed,1,21/10/2026 07:48:00,21/10/2026 10:00:00,,,403,BOT-02,Region: North
+CLM-10278,Completed,1,21/10/2026 14:06:00,21/10/2026 16:58:00,,,154,BOT-01,Region: West
+CLM-10279,Completed,1,21/10/2026 09:27:00,21/10/2026 11:47:00,,,347,BOT-03,Region: North
+CLM-10280,Exception,1,21/10/2026 09:17:00,,21/10/2026 12:37:00,Claim has no receipt attached,229,BOT-02,Region: East
+CLM-10281,Completed,1,21/10/2026 16:08:00,21/10/2026 18:19:00,,,197,BOT-03,Region: East
+CLM-10282,Completed,1,21/10/2026 08:14:00,21/10/2026 11:12:00,,,403,BOT-01,Region: West
+CLM-10283,Exception,1,21/10/2026 12:10:00,,21/10/2026 13:15:00,Expense portal did not load within 30 seconds,157,BOT-02,Region: East
+CLM-10283,Completed,2,21/10/2026 12:10:00,21/10/2026 15:49:00,,,573,BOT-02,Region: East
+CLM-10284,Completed,1,21/10/2026 16:25:00,21/10/2026 19:16:00,,,298,BOT-02,Region: West
+CLM-10285,Completed,1,21/10/2026 13:08:00,21/10/2026 15:43:00,,,110,BOT-02,Region: East
+CLM-10286,Exception,1,21/10/2026 13:19:00,,21/10/2026 14:31:00,Claim amount is over the policy limit,173,BOT-03,Region: North
+CLM-10287,Completed,1,21/10/2026 14:07:00,21/10/2026 16:19:00,,,177,BOT-01,Region: West
+CLM-10288,Completed,1,21/10/2026 16:23:00,21/10/2026 19:03:00,,,191,BOT-03,Region: North
+CLM-10289,Completed,1,21/10/2026 15:22:00,21/10/2026 16:40:00,,,240,BOT-03,Region: West
+CLM-10290,Completed,1,22/10/2026 16:15:00,22/10/2026 16:58:00,,,328,BOT-01,Region: North
+CLM-10291,Exception,1,22/10/2026 07:49:00,,22/10/2026 09:23:00,Claim has no receipt attached,382,BOT-01,Region: North
+CLM-10292,Completed,1,22/10/2026 14:46:00,22/10/2026 17:58:00,,,401,BOT-03,Region: West
+CLM-10293,Exception,1,22/10/2026 07:16:00,,22/10/2026 07:55:00,Expense portal did not load within 30 seconds,66,BOT-02,Region: North
+CLM-10293,Completed,2,22/10/2026 07:16:00,22/10/2026 08:25:00,,,272,BOT-03,Region: North
+CLM-10294,Completed,1,22/10/2026 14:20:00,22/10/2026 15:19:00,,,114,BOT-01,Region: East
+CLM-10295,Completed,1,22/10/2026 15:59:00,22/10/2026 16:54:00,,,263,BOT-02,Region: West
+CLM-10296,Completed,1,22/10/2026 16:38:00,22/10/2026 20:08:00,,,213,BOT-01,Region: North
+CLM-10297,Exception,1,22/10/2026 07:32:00,,22/10/2026 10:08:00,Expense portal did not load within 30 seconds,342,BOT-01,Region: North
+CLM-10297,Completed,2,22/10/2026 07:32:00,22/10/2026 08:58:00,,,489,BOT-02,Region: North
+CLM-10298,Completed,1,22/10/2026 12:39:00,22/10/2026 15:29:00,,,108,BOT-01,Region: East
+CLM-10299,Completed,1,22/10/2026 16:40:00,22/10/2026 20:10:00,,,98,BOT-03,Region: North
+CLM-10300,Completed,1,22/10/2026 07:33:00,22/10/2026 09:01:00,,,68,BOT-03,Region: West
+CLM-10301,Completed,1,22/10/2026 08:18:00,22/10/2026 10:32:00,,,350,BOT-03,Region: West
+CLM-10302,Completed,1,22/10/2026 13:33:00,22/10/2026 14:28:00,,,412,BOT-02,Region: East
+CLM-10303,Completed,1,22/10/2026 08:40:00,22/10/2026 11:49:00,,,234,BOT-03,Region: West
+CLM-10304,Exception,1,22/10/2026 12:34:00,,22/10/2026 15:14:00,Expense portal did not load within 30 seconds,290,BOT-03,Region: West
+CLM-10304,Completed,2,22/10/2026 12:34:00,22/10/2026 14:26:00,,,571,BOT-03,Region: West
+CLM-10305,Exception,1,22/10/2026 08:27:00,,22/10/2026 09:20:00,Claim has no receipt attached,186,BOT-03,Region: North
+CLM-10306,Completed,1,23/10/2026 13:38:00,23/10/2026 15:31:00,,,62,BOT-02,Region: East
+CLM-10307,Exception,1,23/10/2026 09:15:00,,23/10/2026 12:12:00,Expense portal did not load within 30 seconds,345,BOT-01,Region: East
+CLM-10307,Completed,2,23/10/2026 09:15:00,23/10/2026 11:50:00,,,450,BOT-03,Region: North
+CLM-10308,Exception,1,23/10/2026 12:32:00,,23/10/2026 14:46:00,Expense portal did not load within 30 seconds,271,BOT-03,Region: North
+CLM-10308,Completed,2,23/10/2026 12:32:00,23/10/2026 16:03:00,,,455,BOT-03,Region: West
+CLM-10309,Exception,1,23/10/2026 09:53:00,,23/10/2026 11:05:00,Claim has no receipt attached,312,BOT-02,Region: West
+CLM-10310,Completed,1,23/10/2026 15:15:00,23/10/2026 18:30:00,,,186,BOT-03,Region: East
+CLM-10311,Exception,1,23/10/2026 14:48:00,,23/10/2026 16:48:00,Expense portal did not load within 30 seconds,262,BOT-02,Region: West
+CLM-10311,Completed,2,23/10/2026 14:48:00,23/10/2026 17:18:00,,,547,BOT-03,Region: North
+CLM-10312,Completed,1,23/10/2026 09:19:00,23/10/2026 10:45:00,,,415,BOT-01,Region: West
+CLM-10313,Completed,1,23/10/2026 12:26:00,23/10/2026 15:28:00,,,311,BOT-02,Region: West
+CLM-10314,Completed,1,23/10/2026 11:47:00,23/10/2026 14:46:00,,,118,BOT-03,Region: East
+CLM-10315,Exception,1,23/10/2026 16:23:00,,23/10/2026 18:50:00,Expense portal did not load within 30 seconds,167,BOT-03,Region: East
+CLM-10315,Completed,2,23/10/2026 16:23:00,23/10/2026 20:20:00,,,436,BOT-03,Region: West
+CLM-10316,Exception,1,23/10/2026 11:07:00,,23/10/2026 13:18:00,Ledger rejected the payment,276,BOT-02,Region: North
+CLM-10317,Completed,1,23/10/2026 13:50:00,23/10/2026 16:12:00,,,414,BOT-02,Region: North
+CLM-10318,Completed,1,23/10/2026 16:09:00,23/10/2026 17:47:00,,,115,BOT-02,Region: East
+CLM-10319,Completed,1,23/10/2026 07:45:00,23/10/2026 10:02:00,,,391,BOT-02,Region: West
+CLM-10320,Exception,1,23/10/2026 08:48:00,,23/10/2026 11:35:00,Expense portal did not load within 30 seconds,321,BOT-03,Region: North
+CLM-10320,Completed,2,23/10/2026 08:48:00,23/10/2026 11:47:00,,,494,BOT-02,Region: North
+CLM-10321,Completed,1,23/10/2026 15:32:00,23/10/2026 16:33:00,,,307,BOT-01,Region: East
+CLM-10322,Completed,1,24/10/2026 12:56:00,24/10/2026 15:44:00,,,165,BOT-02,Region: East
+CLM-10323,Exception,1,24/10/2026 14:28:00,,24/10/2026 16:19:00,Claim amount is over the policy limit,94,BOT-01,Region: West
+CLM-10324,Completed,1,24/10/2026 08:51:00,24/10/2026 11:38:00,,,184,BOT-01,Region: West
+CLM-10325,Completed,1,25/10/2026 14:16:00,25/10/2026 17:32:00,,,267,BOT-03,Region: North
+CLM-10326,Completed,1,25/10/2026 14:22:00,25/10/2026 16:52:00,,,161,BOT-02,Region: East
+CLM-10327,Exception,1,25/10/2026 10:39:00,,25/10/2026 13:41:00,Expense portal did not load within 30 seconds,92,BOT-01,Region: West
+CLM-10328,Completed,1,25/10/2026 12:33:00,25/10/2026 15:13:00,,,403,BOT-03,Region: West
+CLM-10329,Completed,1,25/10/2026 13:37:00,25/10/2026 15:42:00,,,238,BOT-03,Region: East
+CLM-10330,Completed,1,25/10/2026 12:04:00,25/10/2026 13:13:00,,,404,BOT-01,Region: West
+CLM-10331,Completed,1,26/10/2026 10:07:00,26/10/2026 12:29:00,,,258,BOT-03,Region: West
+CLM-10332,Completed,1,26/10/2026 14:13:00,26/10/2026 17:33:00,,,415,BOT-01,Region: North
+CLM-10333,Completed,1,26/10/2026 09:50:00,26/10/2026 12:20:00,,,221,BOT-02,Region: East
+CLM-10334,Completed,1,26/10/2026 15:16:00,26/10/2026 18:00:00,,,347,BOT-02,Region: North
+CLM-10335,Exception,1,26/10/2026 15:23:00,,26/10/2026 16:40:00,Claim has no receipt attached,310,BOT-01,Region: West
+CLM-10336,Completed,1,26/10/2026 07:33:00,26/10/2026 10:05:00,,,146,BOT-02,Region: North
+CLM-10337,Exception,1,26/10/2026 15:43:00,,26/10/2026 17:51:00,Expense portal did not load within 30 seconds,338,BOT-01,Region: North
+CLM-10337,Completed,2,26/10/2026 15:43:00,26/10/2026 19:07:00,,,623,BOT-02,Region: East
+CLM-10338,Completed,1,26/10/2026 11:13:00,26/10/2026 12:55:00,,,290,BOT-01,Region: West
+CLM-10339,Completed,1,26/10/2026 09:00:00,26/10/2026 11:04:00,,,361,BOT-03,Region: North
+CLM-10340,Completed,1,26/10/2026 14:18:00,26/10/2026 15:45:00,,,165,BOT-03,Region: West
+CLM-10341,Completed,1,26/10/2026 16:05:00,26/10/2026 17:54:00,,,225,BOT-02,Region: North
+CLM-10342,Completed,1,26/10/2026 08:37:00,26/10/2026 09:27:00,,,270,BOT-03,Region: East
+CLM-10343,Completed,1,26/10/2026 09:15:00,26/10/2026 12:43:00,,,186,BOT-01,Region: North
+CLM-10344,Completed,1,26/10/2026 11:35:00,26/10/2026 14:52:00,,,98,BOT-01,Region: West
+CLM-10345,Completed,1,26/10/2026 15:47:00,26/10/2026 18:18:00,,,248,BOT-02,Region: North
+CLM-10346,Completed,1,27/10/2026 08:35:00,27/10/2026 10:41:00,,,400,BOT-03,Region: West
+CLM-10347,Completed,1,27/10/2026 10:43:00,27/10/2026 12:26:00,,,313,BOT-02,Region: West
+CLM-10348,Completed,1,27/10/2026 16:20:00,27/10/2026 18:22:00,,,308,BOT-01,Region: East
+CLM-10349,Completed,1,27/10/2026 08:41:00,27/10/2026 09:47:00,,,68,BOT-01,Region: West
+CLM-10350,Exception,1,27/10/2026 14:47:00,,27/10/2026 15:55:00,Expense portal did not load within 30 seconds,163,BOT-02,Region: East
+CLM-10350,Completed,2,27/10/2026 14:47:00,27/10/2026 16:15:00,,,363,BOT-02,Region: East
+CLM-10351,Completed,1,27/10/2026 13:20:00,27/10/2026 15:36:00,,,86,BOT-03,Region: North
+CLM-10352,Completed,1,27/10/2026 10:59:00,27/10/2026 11:34:00,,,108,BOT-01,Region: East
+CLM-10353,Completed,1,27/10/2026 10:51:00,27/10/2026 12:53:00,,,64,BOT-02,Region: North
+CLM-10354,Exception,1,27/10/2026 09:15:00,,27/10/2026 10:16:00,Claim has no receipt attached,105,BOT-02,Region: East
+CLM-10355,Completed,1,27/10/2026 13:31:00,27/10/2026 16:50:00,,,128,BOT-01,Region: East
+CLM-10356,Completed,1,27/10/2026 16:03:00,27/10/2026 18:30:00,,,144,BOT-01,Region: North
+CLM-10357,Exception,1,27/10/2026 09:35:00,,27/10/2026 11:05:00,Claim has no receipt attached,286,BOT-01,Region: North
+CLM-10358,Completed,1,27/10/2026 13:33:00,27/10/2026 15:11:00,,,131,BOT-01,Region: East
+CLM-10359,Completed,1,27/10/2026 16:26:00,27/10/2026 17:07:00,,,205,BOT-03,Region: West
+CLM-10360,Completed,1,28/10/2026 15:50:00,28/10/2026 17:40:00,,,260,BOT-01,Region: West
+CLM-10361,Exception,1,28/10/2026 13:35:00,,28/10/2026 14:28:00,Expense portal did not load within 30 seconds,364,BOT-01,Region: West
+CLM-10361,Completed,2,28/10/2026 13:35:00,28/10/2026 15:13:00,,,586,BOT-03,Region: West
+CLM-10362,Exception,1,28/10/2026 13:14:00,,28/10/2026 14:07:00,Claim has no receipt attached,301,BOT-02,Region: East
+CLM-10363,Completed,1,28/10/2026 07:40:00,28/10/2026 10:24:00,,,263,BOT-03,Region: North
+CLM-10364,Completed,1,28/10/2026 14:05:00,28/10/2026 16:57:00,,,387,BOT-01,Region: West
+CLM-10365,Completed,1,28/10/2026 08:25:00,28/10/2026 09:39:00,,,164,BOT-02,Region: North
+CLM-10366,Completed,1,28/10/2026 08:07:00,28/10/2026 08:56:00,,,182,BOT-02,Region: East
+CLM-10367,Completed,1,28/10/2026 14:44:00,28/10/2026 18:07:00,,,401,BOT-01,Region: East
+CLM-10368,Completed,1,28/10/2026 09:20:00,28/10/2026 12:08:00,,,237,BOT-03,Region: West
+CLM-10369,Completed,1,28/10/2026 09:50:00,28/10/2026 10:55:00,,,197,BOT-01,Region: West
+CLM-10370,Exception,1,28/10/2026 14:19:00,,28/10/2026 17:34:00,Claim amount is over the policy limit,355,BOT-02,Region: East
+CLM-10371,Completed,1,28/10/2026 15:31:00,28/10/2026 17:11:00,,,140,BOT-03,Region: North
+CLM-10372,Completed,1,28/10/2026 08:58:00,28/10/2026 09:36:00,,,82,BOT-02,Region: West
+CLM-10373,Completed,1,28/10/2026 13:32:00,28/10/2026 16:28:00,,,78,BOT-03,Region: North
+CLM-10374,Completed,1,28/10/2026 14:09:00,28/10/2026 15:53:00,,,223,BOT-03,Region: West
+CLM-10375,Completed,1,28/10/2026 09:02:00,28/10/2026 10:34:00,,,151,BOT-01,Region: West
+CLM-10376,Exception,1,28/10/2026 08:10:00,,28/10/2026 10:08:00,Claim amount is over the policy limit,219,BOT-02,Region: East
+CLM-10377,Completed,1,29/10/2026 16:37:00,29/10/2026 19:10:00,,,184,BOT-02,Region: East
+CLM-10378,Exception,1,29/10/2026 16:19:00,,29/10/2026 18:38:00,Claim amount is over the policy limit,63,BOT-03,Region: North
+CLM-10379,Exception,1,29/10/2026 07:09:00,,29/10/2026 09:20:00,Expense portal did not load within 30 seconds,396,BOT-03,Region: West
+CLM-10379,Completed,2,29/10/2026 07:09:00,29/10/2026 09:06:00,,,509,BOT-01,Region: West
+CLM-10380,Exception,1,29/10/2026 15:23:00,,29/10/2026 17:09:00,Ledger rejected the payment,132,BOT-03,Region: West
+CLM-10381,Completed,1,29/10/2026 13:21:00,29/10/2026 14:20:00,,,357,BOT-03,Region: West
+CLM-10382,Completed,1,29/10/2026 08:16:00,29/10/2026 09:24:00,,,399,BOT-02,Region: West
+CLM-10383,Completed,1,29/10/2026 13:42:00,29/10/2026 16:12:00,,,222,BOT-01,Region: East
+CLM-10384,Completed,1,29/10/2026 09:19:00,29/10/2026 10:21:00,,,139,BOT-02,Region: West
+CLM-10385,Completed,1,29/10/2026 13:56:00,29/10/2026 16:26:00,,,166,BOT-02,Region: East
+CLM-10386,Exception,1,29/10/2026 08:32:00,,29/10/2026 11:41:00,Expense portal did not load within 30 seconds,420,BOT-02,Region: East
+CLM-10387,Exception,1,29/10/2026 08:33:00,,29/10/2026 11:19:00,Claim has no receipt attached,262,BOT-01,Region: East
+CLM-10388,Exception,1,29/10/2026 13:54:00,,29/10/2026 15:32:00,Claim has no receipt attached,341,BOT-01,Region: East
+CLM-10389,Exception,1,29/10/2026 07:12:00,,29/10/2026 08:20:00,Expense portal did not load within 30 seconds,173,BOT-02,Region: West
+CLM-10389,Completed,2,29/10/2026 07:12:00,29/10/2026 10:58:00,,,584,BOT-01,Region: North
+CLM-10390,Completed,1,29/10/2026 17:00:00,29/10/2026 17:51:00,,,71,BOT-03,Region: West
+CLM-10391,Exception,1,29/10/2026 09:11:00,,29/10/2026 10:17:00,Expense portal did not load within 30 seconds,229,BOT-02,Region: East
+CLM-10391,Completed,2,29/10/2026 09:11:00,29/10/2026 12:42:00,,,375,BOT-03,Region: West
+CLM-10392,Exception,1,29/10/2026 15:28:00,,29/10/2026 17:33:00,Expense portal did not load within 30 seconds,148,BOT-01,Region: West
+CLM-10392,Completed,2,29/10/2026 15:28:00,29/10/2026 18:27:00,,,351,BOT-01,Region: North
+CLM-10393,Exception,1,29/10/2026 11:11:00,,29/10/2026 13:48:00,Claim has no receipt attached,341,BOT-01,Region: West
+CLM-10394,Completed,1,29/10/2026 10:24:00,29/10/2026 13:40:00,,,187,BOT-03,Region: East
+CLM-10395,Completed,1,30/10/2026 13:07:00,30/10/2026 16:06:00,,,236,BOT-02,Region: West
+CLM-10396,Exception,1,30/10/2026 10:04:00,,30/10/2026 11:50:00,Expense portal did not load within 30 seconds,75,BOT-02,Region: North
+CLM-10396,Completed,2,30/10/2026 10:04:00,30/10/2026 13:38:00,,,318,BOT-01,Region: East
+CLM-10397,Completed,1,30/10/2026 11:13:00,30/10/2026 12:44:00,,,88,BOT-02,Region: West
+CLM-10398,Completed,1,30/10/2026 09:57:00,30/10/2026 12:03:00,,,417,BOT-01,Region: North
+CLM-10399,Completed,1,30/10/2026 13:00:00,30/10/2026 14:23:00,,,348,BOT-02,Region: North
+CLM-10400,Exception,1,30/10/2026 12:16:00,,30/10/2026 13:50:00,Expense portal did not load within 30 seconds,88,BOT-01,Region: North
+CLM-10400,Completed,2,30/10/2026 12:16:00,30/10/2026 13:21:00,,,392,BOT-03,Region: East
+CLM-10401,Exception,1,30/10/2026 09:13:00,,30/10/2026 10:03:00,Claim amount is over the policy limit,225,BOT-01,Region: East
+CLM-10402,Completed,1,30/10/2026 15:58:00,30/10/2026 19:22:00,,,251,BOT-01,Region: West
+CLM-10403,Completed,1,30/10/2026 12:09:00,30/10/2026 15:27:00,,,283,BOT-03,Region: West
+CLM-10404,Completed,1,30/10/2026 09:58:00,30/10/2026 12:04:00,,,374,BOT-03,Region: East
+CLM-10405,Completed,1,30/10/2026 13:27:00,30/10/2026 14:47:00,,,125,BOT-03,Region: North
+CLM-10406,Completed,1,30/10/2026 13:40:00,30/10/2026 14:23:00,,,350,BOT-02,Region: North
+CLM-10407,Completed,1,30/10/2026 10:46:00,30/10/2026 11:57:00,,,314,BOT-01,Region: East
+CLM-10408,Completed,1,30/10/2026 12:55:00,30/10/2026 16:21:00,,,105,BOT-02,Region: West
+CLM-10409,Completed,1,30/10/2026 07:11:00,30/10/2026 09:15:00,,,94,BOT-01,Region: North
+CLM-10410,Exception,1,30/10/2026 07:01:00,,30/10/2026 08:18:00,Expense portal did not load within 30 seconds,274,BOT-02,Region: West
+CLM-10410,Completed,2,30/10/2026 07:01:00,30/10/2026 10:25:00,,,513,BOT-02,Region: North
+CLM-10411,Exception,1,30/10/2026 10:50:00,,30/10/2026 12:40:00,Claim has no receipt attached,77,BOT-01,Region: East
+CLM-10412,Completed,1,30/10/2026 12:50:00,30/10/2026 15:45:00,,,98,BOT-01,Region: West
+CLM-10413,Completed,1,30/10/2026 15:14:00,30/10/2026 16:31:00,,,394,BOT-02,Region: East
+CLM-10414,Exception,1,30/10/2026 07:54:00,,30/10/2026 10:13:00,Expense portal did not load within 30 seconds,157,BOT-03,Region: North
+CLM-10414,Completed,2,30/10/2026 07:54:00,30/10/2026 10:06:00,,,493,BOT-02,Region: East
+CLM-10415,Exception,1,31/10/2026 07:50:00,,31/10/2026 09:04:00,Claim has no receipt attached,311,BOT-01,Region: West
+CLM-10416,Exception,1,31/10/2026 15:11:00,,31/10/2026 18:29:00,Expense portal did not load within 30 seconds,147,BOT-01,Region: West
+CLM-10416,Completed,2,31/10/2026 15:11:00,31/10/2026 17:34:00,,,266,BOT-02,Region: West
+CLM-10417,Completed,1,01/11/2026 08:33:00,01/11/2026 10:45:00,,,249,BOT-02,Region: East
+CLM-10418,Exception,1,01/11/2026 11:29:00,,01/11/2026 14:28:00,Expense portal did not load within 30 seconds,197,BOT-03,Region: East
+CLM-10419,Completed,1,01/11/2026 08:27:00,01/11/2026 11:32:00,,,271,BOT-01,Region: West
+CLM-10420,Completed,1,01/11/2026 15:55:00,01/11/2026 18:56:00,,,303,BOT-02,Region: West
